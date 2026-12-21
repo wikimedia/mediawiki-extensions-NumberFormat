@@ -1,0 +1,10 @@
+{
+	"@metadata": {
+		"authors": [
+			"Tauqeerkhansurani"
+		]
+	},
+	"numberformat_desc": "عدداں دی فارمیٹ: ہزار وکھ کرݨ آلے شامل کرو، ݙتی اعشاری گݨتری تئیں گول کرو",
+	"numberformat_wrongnargs": "\"number_format\" کیتے دلائل دی غلط گݨتری۔",
+	"numberformat_firstargument": "\"number_format\" دا پہلا دلیل عدد ہووݨا چاہیدا ہے۔"
+}
